@@ -28,6 +28,7 @@ The last command, if run successfully will confirm that Docker is correctly inst
     8  docker system df
     9  docker run -it centos /bin/bash
    10  docker run jptazzo/clock
+
    11  docker run jpetazzo/clock
    12  docker run -d jpetazzo/clock
    13  docker ps
