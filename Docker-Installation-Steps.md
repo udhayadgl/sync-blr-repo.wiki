@@ -18,33 +18,32 @@ The last command, if run successfully will confirm that Docker is correctly inst
 
 ======================================
 
-    1  exit
-    2  docker ps
-    3  docker ps -a
-    4  docker system df
-    5  docker ps -aq
-    6  docker ps -lq
-    7  docker run -it centos /bin/bash
-    8  docker system df
-    9  docker run -it centos /bin/bash
-   10  docker run jptazzo/clock
-
-   11  docker run jpetazzo/clock
-   12  docker run -d jpetazzo/clock
-   13  docker ps
-   14  docker logs charming_payne
-   15  docker logs -3 charming_payne
-   16  docker logs --tail 3 charming_payne
-   17  docker logs --tail 1 charming_payne
-   18  docker logs --tail 1 --follow charming_payne
-   19  docker ps -a
-   20  docker rm a974f1b11ed0
-   21  docker rm 9ceb961bdd67
-   22  docker kill 9ceb961bdd67
-   23  docker rm 9ceb961bdd67
-   24  docker ps -a
-   25  docker start bbb0d5913dd3
-   26  docker ps
-   27  docker exec -i -t bbb0d5913dd3 /bin/bash
-   28  docker start -i 1f837c03dd6a
-   29  history
+   1. 1. * *  1  exit
+1. 1. * *     2  docker ps
+1. 1. * *     3  docker ps -a
+1. 1. * *     4  docker system df
+1. 1. * *     5  docker ps -aq
+1. 1. * *     6  docker ps -lq
+1. 1. * *     7  docker run -it centos /bin/bash
+1. 1. * *     8  docker system df
+1. 1. * *     9  docker run -it centos /bin/bash
+1. 1. * *    10  docker run jptazzo/clock
+1. 1. * *    11  docker run jpetazzo/clock
+1. 1. * *    12  docker run -d jpetazzo/clock
+1. 1. * *    13  docker ps
+1. 1. * *    14  docker logs charming_payne
+1. 1. * *    15  docker logs -3 charming_payne
+1. 1. * *    16  docker logs --tail 3 charming_payne
+1. 1. * *    17  docker logs --tail 1 charming_payne
+1. 1. * *    18  docker logs --tail 1 --follow charming_payne
+1. 1. * *    19  docker ps -a
+1. 1. * *    20  docker rm a974f1b11ed0
+1. 1. * *    21  docker rm 9ceb961bdd67
+1. 1. * *    22  docker kill 9ceb961bdd67
+1. 1. * *    23  docker rm 9ceb961bdd67
+1. 1. * *    24  docker ps -a
+1. 1. * *    25  docker start bbb0d5913dd3
+1. 1. * *    26  docker ps
+1. 1. * *    27  docker exec -i -t bbb0d5913dd3 /bin/bash
+1. 1. * *    28  docker start -i 1f837c03dd6a
+1. 1. * *    29  history
