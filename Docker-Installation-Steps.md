@@ -16,7 +16,6 @@ sudo docker run hello-world
 
 The last command, if run successfully will confirm that Docker is correctly installed on your system or not.
 
-3ce8e2dd161e
 ======================================
     1  exit
     2  docker ps
