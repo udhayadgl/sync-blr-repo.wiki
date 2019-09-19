@@ -18,7 +18,7 @@ The last command, if run successfully will confirm that Docker is correctly inst
 
 ======================================
 
-   1. 1. * *  1  exit
+1. 1. * *     1  exit
 1. 1. * *     2  docker ps
 1. 1. * *     3  docker ps -a
 1. 1. * *     4  docker system df
